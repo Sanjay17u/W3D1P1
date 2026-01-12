@@ -8,7 +8,7 @@ function DetailsScreen ({ goBack }) {
                 <Text>Details</Text>
 
                 <Button
-                    title='Go To Details'
+                    title='Go Back'
                     onPress={ goBack }
                 />
             </View>
